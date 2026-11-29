@@ -106,6 +106,22 @@
             "offsetY": 7,
             "font": "-",
             "owner": 1050383763122696283
+        },
+        {
+            "x": 1,
+            "z": 1,
+            "image": "custom.pin.png",
+            "imageAnchor": [
+                0.5,
+                1
+            ],
+            "imageScale": 0.2,
+            "text": "spawn wow",
+            "textColor": "white",
+            "offsetX": 0,
+            "offsetY": 7,
+            "font": "-",
+            "owner": 1203781882148429849
         }
     ]
 }
