@@ -74,6 +74,22 @@
             "offsetY": 7,
             "font": "-",
             "owner": 817400091627356196
+        },
+        {
+            "x": -431,
+            "z": 10240,
+            "image": "custom.pin.png",
+            "imageAnchor": [
+                0.5,
+                1
+            ],
+            "imageScale": 0.2,
+            "text": "Elliott Road",
+            "textColor": "white",
+            "offsetX": 0,
+            "offsetY": 7,
+            "font": "-",
+            "owner": 1050383763122696283
         }
     ]
 }
