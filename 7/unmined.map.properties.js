@@ -7,7 +7,7 @@ var UnminedMapProperties = {
     minRegionX: -13,
     minRegionZ: -17,
     maxRegionX: 13,
-    maxRegionZ: 78,
+    maxRegionZ: 118,
     worldName: "Season 7",
     background: "",
     markers: new Array(),
