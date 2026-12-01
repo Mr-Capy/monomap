@@ -4,7 +4,7 @@ var UnminedMapProperties = {
     maxZoom: 3,
     defaultZoom: 0,
     imageFormat: "jpeg",
-    minRegionX: -13,
+    minRegionX: -22,
     minRegionZ: -17,
     maxRegionX: 13,
     maxRegionZ: 118,
