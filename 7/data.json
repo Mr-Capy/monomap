@@ -122,6 +122,22 @@
             "offsetY": 7,
             "font": "-",
             "owner": 1203781882148429849
+        },
+        {
+            "x": -967,
+            "z": -1867,
+            "image": "custom.pin.png",
+            "imageAnchor": [
+                0.5,
+                1
+            ],
+            "imageScale": 0.2,
+            "text": "winter village thing",
+            "textColor": "white",
+            "offsetX": 0,
+            "offsetY": 7,
+            "font": "-",
+            "owner": 817400091627356196
         }
     ]
 }
