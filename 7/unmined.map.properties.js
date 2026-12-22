@@ -6,7 +6,7 @@ var UnminedMapProperties = {
     imageFormat: "jpeg",
     minRegionX: -48,
     minRegionZ: -17,
-    maxRegionX: 13,
+    maxRegionX: 42,
     maxRegionZ: 118,
     worldName: "Season 7",
     background: "",
