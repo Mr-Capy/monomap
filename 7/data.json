@@ -170,6 +170,22 @@
             "offsetY": 7,
             "font": "-",
             "owner": 1315805509848268830
+        },
+        {
+            "x": 1075,
+            "z": 0,
+            "image": "custom.pin.png",
+            "imageAnchor": [
+                0.5,
+                1
+            ],
+            "imageScale": 0.2,
+            "text": "Eastmark Island",
+            "textColor": "white",
+            "offsetX": 0,
+            "offsetY": 7,
+            "font": "-",
+            "owner": 1050383763122696283
         }
     ]
 }
