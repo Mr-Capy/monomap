@@ -156,22 +156,6 @@
             "owner": 1050383763122696283
         },
         {
-            "x": 1075,
-            "z": 0,
-            "image": "custom.pin.png",
-            "imageAnchor": [
-                0.5,
-                1
-            ],
-            "imageScale": 0.2,
-            "text": "Eastmark Island  | NO FULL LOOTING & NO ASYLUM SEEK (THAT INCLUDES YOU PREFRESHIES)",
-            "textColor": "white",
-            "offsetX": 0,
-            "offsetY": 7,
-            "font": "-",
-            "owner": 1050383763122696283
-        },
-        {
             "x": 0,
             "z": 900,
             "image": "custom.pin.png",
