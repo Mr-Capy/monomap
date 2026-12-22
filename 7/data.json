@@ -170,6 +170,22 @@
             "offsetY": 7,
             "font": "-",
             "owner": 1050383763122696283
+        },
+        {
+            "x": 0,
+            "z": 900,
+            "image": "custom.pin.png",
+            "imageAnchor": [
+                0.5,
+                1
+            ],
+            "imageScale": 0.2,
+            "text": "I dont like this chunk",
+            "textColor": "white",
+            "offsetX": 0,
+            "offsetY": 7,
+            "font": "-",
+            "owner": 1315805509848268830
         }
     ]
 }
