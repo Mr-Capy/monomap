@@ -76,22 +76,6 @@
             "owner": 817400091627356196
         },
         {
-            "x": -673,
-            "z": 114,
-            "image": "custom.pin.png",
-            "imageAnchor": [
-                0.5,
-                1
-            ],
-            "imageScale": 0.2,
-            "text": "test",
-            "textColor": "white",
-            "offsetX": 0,
-            "offsetY": 7,
-            "font": "-",
-            "owner": 1261135885181780022
-        },
-        {
             "x": -4000,
             "z": 40000,
             "image": "custom.pin.png",
